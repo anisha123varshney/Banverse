@@ -1,0 +1,4264 @@
+
+--- NEW REQUEST: 69a508e2a65131d65a8082f7 ---
+DB: test, Users: 4
+Student: suprabha sah, Interests: ['technical', 'ai', 'robotics', '']
+Found 1 clubs and 2 events
+
+--- NEW REQUEST: 69a508e2a65131d65a8082f7 ---
+DB: test, Users: 4
+Student: suprabha sah, Interests: ['technical', 'ai', 'robotics', '']
+Found 1 clubs and 2 events
+
+--- NEW AI REQUEST: 69a508e2a65131d65a8082f7 ---
+Student: suprabha sah, Interests: ['technical', 'ai', 'robotics', '']
+DB Data: 1 clubs, 2 events
+
+--- NEW AI REQUEST: 69a508e2a65131d65a8082f7 ---
+Student: suprabha sah, Interests: ['technical', 'ai', 'robotics', '']
+DB Data: 1 clubs, 2 events
+
+--- NEW AI REQUEST: 69a508e2a65131d65a8082f7 ---
+Student: suprabha sah, Interests: ['technical', 'ai', 'robotics', '']
+DB Data: 1 clubs, 2 events
+✅ AI Backend successfully connected to DB: 'test'
+✅ AI Backend successfully connected to DB: 'test'
+✅ AI Backend successfully connected to DB: 'test'
+✅ AI Backend successfully connected to DB: 'test'
+✅ AI Backend successfully connected to DB: 'test'
+✅ AI Backend successfully connected to DB: 'test'
+✅ AI Backend successfully connected to DB: 'test'
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', ''], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.00
+Event 'Robotics workshop': Match Score 1.00
+Returning 1 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', ''], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.00
+Event 'Robotics workshop': Match Score 1.00
+Returning 1 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', ''], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.00
+Event 'Robotics workshop': Match Score 1.00
+Returning 1 recommended events.
+✅ AI Backend successfully connected to DB: 'test'
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', ''], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.00
+Event 'Robotics workshop': Match Score 1.00
+Returning 1 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', ''], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.00
+Event 'Robotics workshop': Match Score 1.00
+Returning 1 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', ''], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.00
+Event 'Robotics workshop': Match Score 1.00
+Returning 1 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', ''], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.00
+Event 'Robotics workshop': Match Score 1.00
+Returning 1 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 3 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+✅ AI Backend successfully connected to DB: 'test'
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 6 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'finance workshop': Match Score 1.00
+Returning 4 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 6 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'finance workshop': Match Score 1.00
+Returning 4 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 6 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'finance workshop': Match Score 1.00
+Returning 4 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 6 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Cultural audition': Match Score 0.46
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'finance workshop': Match Score 1.00
+Returning 4 recommended events.
+✅ AI Backend successfully connected to DB: 'test'
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.46
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.46
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.46
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics', 'dance', 'cultural'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.46
+Returning 3 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69b15a8614c7271d15d7a12c ---
+User: bhuvi vishwakarma, Interests: [], Registered: 0
+Found 5 events in database 'test'
+Event 'AI hackathon': Match Score 0.00
+Event 'Robotics workshop': Match Score 0.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 0.00
+Event 'cultural Audition': Match Score 0.00
+Returning 0 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69b15a8614c7271d15d7a12c ---
+User: bhuvi vishwakarma, Interests: [], Registered: 0
+Found 5 events in database 'test'
+Event 'AI hackathon': Match Score 0.00
+Event 'Robotics workshop': Match Score 0.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 0.00
+Event 'cultural Audition': Match Score 0.00
+Returning 0 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69b15a8614c7271d15d7a12c ---
+User: bhuvi vishwakarma, Interests: [], Registered: 0
+Found 5 events in database 'test'
+Event 'AI hackathon': Match Score 0.00
+Event 'Robotics workshop': Match Score 0.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 0.00
+Event 'cultural Audition': Match Score 0.00
+Returning 0 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69b15a8614c7271d15d7a12c ---
+User: bhuvi vishwakarma, Interests: [], Registered: 0
+Found 5 events in database 'test'
+Event 'AI hackathon': Match Score 0.00
+Event 'Robotics workshop': Match Score 0.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 0.00
+Event 'cultural Audition': Match Score 0.00
+Returning 0 recommended events.
+✅ AI Backend successfully connected to DB: 'test'
+✅ AI Backend successfully connected to DB: 'test'
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 5 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'sports competition': Match Score 0.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+User: suprabha sah, Interests: ['technical', 'ai', 'robotics'], Registered: 3
+Found 4 events in database 'test'
+SKIPPING 'AI hackathon': User already registered.
+Event 'Robotics workshop': Match Score 1.00
+Event 'AI summit workshop': Match Score 1.00
+Event 'cultural Audition': Match Score 0.00
+Returning 2 recommended events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+ERROR: Student 69a508e2a65131d65a8082f7 not found
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 4 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+PROMOTING Behavioral Discovery: Event 'Workshop' from your club.
+Returning 1 behavioral events.
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 4 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+PROMOTING Behavioral Discovery: Event 'Workshop' from your club.
+Returning 1 behavioral events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 4 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+PROMOTING Behavioral Discovery: Event 'AI hackathon' from your club.
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'Robotics workshop' from your club.
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'AI summit workshop' from your club.
+Returning 3 behavioral events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 4 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+PROMOTING Behavioral Discovery: Event 'AI hackathon' from your club.
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'Robotics workshop' from your club.
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'AI summit workshop' from your club.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 4 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+PROMOTING Behavioral Discovery: Event 'AI hackathon' from your club.
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'Robotics workshop' from your club.
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'AI summit workshop' from your club.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 4 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+PROMOTING Behavioral Discovery: Event 'AI hackathon' from your club.
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'Robotics workshop' from your club.
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'AI summit workshop' from your club.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+PROMOTING Behavioral Discovery: Event 'AI hackathon' from your club.
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'Robotics workshop' from your club.
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'AI summit workshop' from your club.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+PROMOTING Behavioral Discovery: Event 'Cultural auditions' from your club.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+PROMOTING Behavioral Discovery: Event 'AI hackathon' from your club.
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'Robotics workshop' from your club.
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+PROMOTING Behavioral Discovery: Event 'AI summit workshop' from your club.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+PROMOTING Behavioral Discovery: Event 'Cultural auditions' from your club.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+PROMOTING Behavioral Discovery: Event 'AI hackathon' from your club.
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+PROMOTING Behavioral Discovery: Event 'Robotics workshop' from your club.
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+PROMOTING Behavioral Discovery: Event 'AI summit workshop' from your club.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+PROMOTING Behavioral Discovery: Event 'Cultural auditions' from your club.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+PROMOTING Behavioral Discovery: Event 'AI hackathon' from your club.
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+PROMOTING Behavioral Discovery: Event 'Robotics workshop' from your club.
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+PROMOTING Behavioral Discovery: Event 'AI summit workshop' from your club.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+PROMOTING Behavioral Discovery: Event 'Cultural auditions' from your club.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+PROMOTING Behavioral Discovery: Event 'AI hackathon' from your club.
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+PROMOTING Behavioral Discovery: Event 'Robotics workshop' from your club.
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+PROMOTING Behavioral Discovery: Event 'AI summit workshop' from your club.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+PROMOTING Behavioral Discovery: Event 'Cultural auditions' from your club.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+CAT MATCH: AI hackathon
+CLUB MATCH: AI hackathon
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+CLUB MATCH: Robotics workshop
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+CLUB MATCH: AI summit workshop
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+CLUB MATCH: Cultural auditions
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+CAT MATCH: AI hackathon
+CLUB MATCH: AI hackathon
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+CLUB MATCH: Robotics workshop
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+CLUB MATCH: AI summit workshop
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+CLUB MATCH: Cultural auditions
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+CAT MATCH: AI hackathon
+CLUB MATCH: AI hackathon
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+CLUB MATCH: Robotics workshop
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+CLUB MATCH: AI summit workshop
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+CLUB MATCH: Cultural auditions
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.03
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.47
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 1.84
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 1.84
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 1.84
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 1.84
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 1.84
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 1.84
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 1.84
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.99
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.44
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 1.84
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+Event 'AI hackathon': Match 1.00
+Event 'Robotics workshop': Match 0.45
+Event 'AI summit workshop': Match 1.00
+Event 'Cultural auditions': Match 0.45
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+Event 'AI hackathon': Match 1.00
+Event 'Robotics workshop': Match 0.45
+Event 'AI summit workshop': Match 1.00
+Event 'Cultural auditions': Match 0.45
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+Event 'AI hackathon': Match 1.00
+Event 'Robotics workshop': Match 0.45
+Event 'AI summit workshop': Match 1.00
+Event 'Cultural auditions': Match 0.45
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 2.10
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.90
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.50
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.90
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+✅ Chatbot Engine Initialized
+✅ Chatbot Engine Initialized
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+--- CHAT REQUEST: 'tell me about AI hackathon' ---
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+--- CHAT REQUEST: 'tell me about AI hackathon ' ---
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+--- CHAT REQUEST: 'tell me about AI hackathon' ---
+Scanning 5 events for match.
+MATCH FOUND: Event 'ai hackathon'
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+Scanning 5 events for match.
+MATCH FOUND: Event 'ai hackathon'
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+Scanning 5 events for match.
+MATCH FOUND: Event 'ai hackathon'
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+--- CHAT REQUEST: 'hey ' ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+Scanning 5 events for match.
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+--- CHAT REQUEST: 'can you tell me about all the clubs ' ---
+Scanning 5 events for match.
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+--- CHAT REQUEST: 'tell me about the clubs here' ---
+Scanning 5 events for match.
+--- CHAT REQUEST: 'tell about AI hackathon ' ---
+Scanning 5 events for match.
+MATCH FOUND: Event 'ai hackathon'
+--- CHAT REQUEST: 'tell me about all the clubs ' ---
+Scanning 5 events for match.
+✅ Chatbot Engine Initialized
+✅ Chatbot Engine Initialized
+--- CHAT REQUEST: 'tell me about build cv club ' ---
+Loaded 5 events and 2 clubs from DB.
+SPECIFIC CLUB MATCH: 'build cv' (score=1.00)
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+--- CHAT REQUEST: 'hello' ---
+Loaded 5 events and 2 clubs from DB.
+--- CHAT REQUEST: 'what is this platform about ?' ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+Loaded 5 events and 2 clubs from DB.
+--- CHAT REQUEST: 'can you tell me about all the clubs in this' ---
+Loaded 5 events and 2 clubs from DB.
+LISTING ALL 2 clubs.
+--- CHAT REQUEST: 'can you tell me events of the club build cv' ---
+Loaded 5 events and 2 clubs from DB.
+SPECIFIC CLUB MATCH: 'build cv' (score=1.00)
+--- CHAT REQUEST: 'whata re all the events on this platform' ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Loaded 5 events and 2 clubs from DB.
+LISTING ALL 5 events.
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'AI hackathon' from joined club.
+Event 'AI hackathon': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Robotics workshop' from joined club.
+Event 'Robotics workshop': Final Match Score 0.40
+BEHAVIORAL MATCH: Event 'AI summit workshop' from joined club.
+Event 'AI summit workshop': Final Match Score 1.00
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 5 events for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+✅ Chatbot Engine Initialized
+✅ Chatbot Engine Initialized
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+--- CHAT REQUEST: 'hello' ---
+Loaded 5 events and 2 clubs from DB.
+--- CHAT REQUEST: 'tell me about all the clubs ' ---
+Loaded 5 events and 2 clubs from DB.
+LISTING ALL 2 clubs.
+--- CHAT REQUEST: 'what is banverse all about ?' ---
+Loaded 5 events and 2 clubs from DB.
+--- CHAT REQUEST: 'can you tell me  all the events in the build cv club ' ---
+Loaded 5 events and 2 clubs from DB.
+SPECIFIC CLUB MATCH: 'build cv' (score=1.00)
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+--- CHAT REQUEST: 'list all the evnents of the build cv club ' ---
+❌ CHATBOT ERROR: ac-dptz8gk-shard-00-02.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),ac-dptz8gk-shard-00-00.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),ac-dptz8gk-shard-00-01.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69c51138d822a0a7269e741c, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-dptz8gk-shard-00-00.yph1gnu.mongodb.net', 27017) server_type: Unknown, rtt: None, error=NetworkTimeout('ac-dptz8gk-shard-00-00.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-dptz8gk-shard-00-01.yph1gnu.mongodb.net', 27017) server_type: Unknown, rtt: None, error=NetworkTimeout('ac-dptz8gk-shard-00-01.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-dptz8gk-shard-00-02.yph1gnu.mongodb.net', 27017) server_type: Unknown, rtt: None, error=NetworkTimeout('ac-dptz8gk-shard-00-02.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "D:\banverse1\banverse\aibackend\chatbot\chatbot_engine.py", line 54, in get_response
+    collection_names = await db.list_collection_names()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\database.py", line 1241, in list_collection_names
+    return self._list_collection_names(session, filter, comment, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\database.py", line 1206, in _list_collection_names
+    result["name"] for result in self._list_collections_helper(session=session, **kwargs)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\database.py", line 1144, in _list_collections_helper
+    return self._client._retryable_read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2048, in _retryable_read
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2763, in run
+    return self._read() if self._is_read else self._write()
+           ^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2908, in _read
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2856, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 428, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 402, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 298, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Suprabha Sah\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 359, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: ac-dptz8gk-shard-00-02.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),ac-dptz8gk-shard-00-00.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),ac-dptz8gk-shard-00-01.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69c51138d822a0a7269e741c, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-dptz8gk-shard-00-00.yph1gnu.mongodb.net', 27017) server_type: Unknown, rtt: None, error=NetworkTimeout('ac-dptz8gk-shard-00-00.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-dptz8gk-shard-00-01.yph1gnu.mongodb.net', 27017) server_type: Unknown, rtt: None, error=NetworkTimeout('ac-dptz8gk-shard-00-01.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-dptz8gk-shard-00-02.yph1gnu.mongodb.net', 27017) server_type: Unknown, rtt: None, error=NetworkTimeout('ac-dptz8gk-shard-00-02.yph1gnu.mongodb.net:27017: timed out (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+
+--- CHAT REQUEST: 'list all the evnents of the build cv club' ---
+Loaded 5 events and 2 clubs from DB.
+SPECIFIC CLUB MATCH: 'build cv' (score=1.00)
+--- CHAT REQUEST: 'events list ' ---
+Loaded 5 events and 2 clubs from DB.
+LISTING ALL 5 events.
+--- CHAT REQUEST: 'tell the events of the build cv club only ' ---
+Loaded 5 events and 2 clubs from DB.
+SPECIFIC CLUB MATCH: 'build cv' (score=1.00)
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69c2e8ccf0d0351645302331 ---
+Analyzing 2 upcoming events (from 2026-03-26) for user activity matching.
+BEHAVIORAL MATCH: Event 'Workshop' from joined club.
+Event 'Workshop': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+✅ Chatbot Engine Initialized
+✅ Chatbot Engine Initialized
+✅ Chatbot Engine Initialized
+✅ BanBot (Friendly Guide) Initialized
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+--- BANBOT REQUEST: 'hello' ---
+--- BANBOT REQUEST: 'how are you' ---
+--- BANBOT REQUEST: 'can you please help me explore the clubs and suggest me which club is good ' ---
+--- BANBOT REQUEST: 'and what about events what are best for me ' ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 2 upcoming events (from 2026-03-27) for user activity matching.
+BEHAVIORAL MATCH: Event 'Cultural auditions' from joined club.
+Event 'Cultural auditions': Final Match Score 0.40
+--- BANBOT REQUEST: 'hello' ---
+--- BANBOT REQUEST: 'which event can i register in ?' ---
+--- BANBOT REQUEST: 'list all the vents' ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 1 upcoming events (from 2026-03-30) for user activity matching.
+FALLBACK: No personalized matches. Returning top upcoming events.
+Analyzing 1 upcoming events (from 2026-03-30) for user activity matching.
+FALLBACK: No personalized matches. Returning top upcoming events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 1 upcoming events (from 2026-03-30) for user activity matching.
+FALLBACK: No personalized matches. Returning top upcoming events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 1 upcoming events (from 2026-03-30) for user activity matching.
+FALLBACK: No personalized matches. Returning top upcoming events.
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- AI RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+Analyzing 1 upcoming events (from 2026-03-30) for user activity matching.
+FALLBACK: No personalized matches. Returning top upcoming events.
+Analyzing 1 upcoming events (from 2026-03-30) for user activity matching.
+FALLBACK: No personalized matches. Returning top upcoming events.
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+
+--- INTELLIGENT RECOMMENDATION REQUEST: 69a508e2a65131d65a8082f7 ---
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+✅ BanBot AI (distilgpt2) Loaded Successfully
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+--- BANBOT REQUEST: 'hello' ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+--- BANBOT REQUEST: 'how are you ' ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+--- BANBOT REQUEST: 'hey can you help me explore all clubs' ---
+⚠️ BanBot AI load failed (Internet/Timeout): The read operation timed out
+⚠️ BanBot AI load failed (Internet/Timeout): The read operation timed out
+✅ Banverse AI Assistant Loaded
+✅ Banverse AI Assistant Loaded
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+✅ Banverse AI Assistant Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69c2e8ccf0d0351645302331 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69c2e8ccf0d0351645302331 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69d09c232de8f0b10502e061 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69d09c232de8f0b10502e061 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69d09c232de8f0b10502e061 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69d09c232de8f0b10502e061 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE INTELLIGENT HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 2
+Returning 2 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 3
+Returning 1 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 3
+Returning 1 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 3
+Returning 1 events, 2 clubs
+Active clubs: 3
+Returning 1 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Student: Anisha varshney, interests: []
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 3
+Returning 1 events, 2 clubs
+Active clubs: 3
+Returning 1 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 3
+Returning 1 events, 2 clubs
+Active clubs: 3
+Returning 1 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 3
+Returning 1 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 3
+Returning 1 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 3
+Returning 1 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 3
+Returning 1 events, 2 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69b15a8614c7271d15d7a12c ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: bhuvi vishwakarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 3 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 3 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 2
+Scored events: 2
+Active clubs: 3
+Returning 2 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d09c232de8f0b10502e061 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: swati kushwaha, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 2 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+<<<<<<< HEAD
+=======
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 0
+Fallback recent events: 7
+Scored events: 7
+Active clubs: 2
+Returning 5 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 0
+Fallback recent events: 7
+Scored events: 7
+Active clubs: 2
+Returning 5 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 0
+Fallback recent events: 7
+Scored events: 7
+Active clubs: 2
+Returning 5 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events found: 0
+Scored events: 0
+Active clubs: 2
+Returning 0 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events found: 0
+Scored events: 0
+Active clubs: 2
+Returning 0 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events found: 0
+Scored events: 0
+Active clubs: 2
+Returning 0 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events found: 0
+Scored events: 0
+Active clubs: 2
+Returning 0 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events found: 0
+Scored events: 0
+Active clubs: 2
+Returning 0 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events found: 0
+Scored events: 0
+Active clubs: 2
+Returning 0 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events found: 0
+Scored events: 0
+Active clubs: 2
+Returning 0 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events found: 0
+Scored events: 0
+Active clubs: 2
+Returning 0 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events found: 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events found: 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events found: 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events found: 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai', 'c']
+Upcoming events found: 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai', 'c']
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events found: 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai', 'c']
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai', 'c']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai', 'c']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai', 'c']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+>>>>>>> e0daeeba4f3d30afb4522f11b94df34242845fd0
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+<<<<<<< HEAD
+=======
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+>>>>>>> e0daeeba4f3d30afb4522f11b94df34242845fd0
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+<<<<<<< HEAD
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+=======
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+>>>>>>> e0daeeba4f3d30afb4522f11b94df34242845fd0
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+<<<<<<< HEAD
+--- BANVERSE HYBRID ENGINE: 12345 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student not found
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+=======
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+>>>>>>> e0daeeba4f3d30afb4522f11b94df34242845fd0
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+<<<<<<< HEAD
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+=======
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Student: suprabha sah, interests: ['technical', 'ai']
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+>>>>>>> e0daeeba4f3d30afb4522f11b94df34242845fd0
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+<<<<<<< HEAD
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+=======
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Student: suprabha sah, interests: ['technical', 'ai']
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+>>>>>>> e0daeeba4f3d30afb4522f11b94df34242845fd0
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+<<<<<<< HEAD
+=======
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Student: suprabha sah, interests: ['technical', 'ai']
+Active clubs: 2
+Returning 1 events, 1 clubs
+>>>>>>> e0daeeba4f3d30afb4522f11b94df34242845fd0
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+<<<<<<< HEAD
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+=======
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Student: suprabha sah, interests: ['technical', 'ai']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69a508e2a65131d65a8082f7 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: suprabha sah, interests: ['technical', 'ai']
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+>>>>>>> e0daeeba4f3d30afb4522f11b94df34242845fd0
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+<<<<<<< HEAD
+=======
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Collections found: ['eventmembers', 'clubmembers', 'behaviors', 'clubs', 'events', 'activities', 'users', 'clubroles', 'notifications', 'clubapplications', 'chats']
+Student: Anisha varshney, interests: []
+Active clubs: 2
+Returning 1 events, 1 clubs
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Using collections: users, events, clubs
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Using collections: users, events, clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+Student: Bhuvi vishwkarma, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Using collections: users, events, clubs
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Using collections: users, events, clubs
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Using collections: users, events, clubs
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Using collections: users, events, clubs
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+✅ Banverse AI Assistant (Stability Mode) Active
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Using collections: users, events, clubs
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Using collections: users, events, clubs
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Using collections: users, events, clubs
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Using collections: users, events, clubs
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Using collections: users, events, clubs
+Student: Bhuvi vishwkarma, interests: []
+
+--- BANVERSE HYBRID ENGINE: 69cb9a5e84133600d99d84be ---
+Using collections: users, events, clubs
+Student: Anisha varshney, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+Active clubs: 2
+Returning 1 events, 1 clubs
+Active clubs: 2
+Returning 1 events, 1 clubs
+
+--- BANVERSE HYBRID ENGINE: 69d505b0fe3b72bbfb810549 ---
+Using collections: users, events, clubs
+Student: Bhuvi vishwkarma, interests: []
+Upcoming events (naive UTC compare): 1
+Scored events: 1
+>>>>>>> e0daeeba4f3d30afb4522f11b94df34242845fd0
+Active clubs: 2
+Returning 1 events, 1 clubs
