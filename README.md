@@ -117,13 +117,6 @@ Live deployment (cloud integration)
 
 ---
 
-## Author
-
-**Suprabha Sah**
-B.Tech IT (3rd Year)
-
----
-
 ## Contribution
 
 Feel free to fork this repository and contribute!
